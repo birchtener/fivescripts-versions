@@ -1,0 +1,19 @@
+{
+  "fs_crosshair": {
+    "name": "Advanced Crosshair System",
+    "version": "1.0.1",
+    "changelog": {
+      "add": [
+        "Config.AccentColor -> Theme's Custom Color"
+      ],
+      "remove": [],
+      "fix": [
+        "Missing slider for saved premade edit modal"
+      ]
+    },
+    "files": [
+      "config/config.lua",
+      "web/"
+    ]
+  }
+}
