@@ -8,7 +8,8 @@
       ],
       "remove": [],
       "fix": [
-        "Missing slider for saved premade edit modal"
+        "Missing slider for saved premade edit modal",
+        "Crosshair export function"
       ]
     },
     "files": [
